@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+_versao-anterior
+.impeccable
+Dockerfile
+*.md
+.claude
+.env*
+*.tsbuildinfo
