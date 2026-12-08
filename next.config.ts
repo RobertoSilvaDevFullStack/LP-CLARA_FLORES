@@ -2,8 +2,16 @@ import type { NextConfig } from "next";
 
 // Sem o domínio, canonical, sitemap e Open Graph sairiam apontando para localhost.
 // Falha alto no build em vez de publicar errado (no Coolify: Build Variable).
-if (process.env.npm_lifecycle_event === "build" && !process.env.NEXT_PUBLIC_SITE_URL) {
-  throw new Error("Defina NEXT_PUBLIC_SITE_URL (ex.: https://seudominio.com.br) antes do build.");
+// Sem protocolo ("claraflores.com.br") o site assume https:// (ver normalizarUrl em content/site.ts).
+if (process.env.npm_lifecycle_event === "build") {
+  const valor = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (!valor) {
+    throw new Error("Defina NEXT_PUBLIC_SITE_URL (ex.: https://seudominio.com.br) antes do build.");
+  }
+  const comProtocolo = /^https?:\/\//i.test(valor) ? valor : `https://${valor}`;
+  if (!URL.canParse(comProtocolo) || !new URL(comProtocolo).hostname.includes(".")) {
+    throw new Error(`NEXT_PUBLIC_SITE_URL inválida: "${valor}". Use algo como https://seudominio.com.br`);
+  }
 }
 
 const nextConfig: NextConfig = {

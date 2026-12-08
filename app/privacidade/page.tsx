@@ -18,7 +18,7 @@ export default function Privacidade() {
         Política de privacidade
       </h1>
       <div className="mt-8 space-y-5 text-tinta-suave [&_h2]:mt-10 [&_h2]:font-display [&_h2]:text-[1.5rem] [&_h2]:text-musgo-900">
-        <p>Última atualização: [PREENCHER: data].</p>
+        <p>Última atualização: 8 de dezembro de 2026.</p>
         <h2>Quais dados este site coleta</h2>
         <p>
           Este site não tem formulários, não usa cookies de rastreamento e não instala ferramentas de análise ou
@@ -34,7 +34,15 @@ export default function Privacidade() {
         <h2>Seus direitos e contato do encarregado</h2>
         <p>
           Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento. Encarregado (DPO):
-          [PREENCHER: nome do responsável] — {contato.email}.
+          Clarice, da Clara Flores do Campo — e-mail{" "}
+          <a href={`mailto:${contato.email}`} className="underline">
+            {contato.email}
+          </a>{" "}
+          ou WhatsApp{" "}
+          <a href={`https://wa.me/${contato.whatsappNumero}`} className="underline">
+            {contato.whatsappVisivel}
+          </a>
+          .
         </p>
       </div>
     </main>

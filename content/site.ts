@@ -20,7 +20,13 @@ import retrato from "@/assets/fotos/portrait-circle.jpg";
 import mapa from "@/assets/fotos/mapa-norte-minas.png";
 
 /** Domínio final: defina NEXT_PUBLIC_SITE_URL no Coolify (ex.: https://seudominio.com.br). */
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+export const siteUrl = normalizarUrl(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000");
+
+/** Aceita "claraflores.com.br", "https://claraflores.com.br/" etc. e devolve "https://claraflores.com.br". */
+export function normalizarUrl(valor: string) {
+  const v = valor.trim().replace(/\/+$/, "");
+  return /^https?:\/\//i.test(v) ? v : `https://${v}`;
+}
 
 export type Foto ={ src: StaticImageData; alt: string; position?: string };
 
