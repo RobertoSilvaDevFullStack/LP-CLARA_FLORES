@@ -33,7 +33,7 @@ export const contato = {
   whatsappNumero: "5538999925865",
   whatsappVisivel: "(38) 99992-5865",
   instagram: "clarafloresdc",
-  email: "clarecomercial75@yahoo.com",
+  email: "claricecorreia75@yahoo.com",
   horario: "Atendimento de segunda a sábado",
 };
 

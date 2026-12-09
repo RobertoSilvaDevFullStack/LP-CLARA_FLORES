@@ -20,7 +20,7 @@ Designer floral com formação em Engenharia Agronômica, atuando desde 2023 em 
 
 ## Operating Context
 
-Casamentos ao ar livre e em salões no sertão mineiro, à noite com varais de luz e lanternas; mesas de bolo com callas, lustres, folhagem. Contato e orçamento acontecem pelo WhatsApp (38) 99992-5865; Instagram @clarafloresdc; e-mail clarecomercial75@yahoo.com.
+Casamentos ao ar livre e em salões no sertão mineiro, à noite com varais de luz e lanternas; mesas de bolo com callas, lustres, folhagem. Contato e orçamento acontecem pelo WhatsApp (38) 99992-5865; Instagram @clarafloresdc; e-mail claricecorreia75@yahoo.com.
 
 ## Capabilities and Constraints
 
