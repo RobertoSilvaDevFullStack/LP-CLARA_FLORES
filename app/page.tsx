@@ -2,8 +2,7 @@ import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
 import { Intro } from "@/components/Intro";
 import { Servicos } from "@/components/Servicos";
-import { Eternizacao } from "@/components/Eternizacao";
-import { Galeria } from "@/components/Galeria";
+import { Portfolio } from "@/components/Portfolio";
 import { Destaque } from "@/components/Destaque";
 import { Depoimentos } from "@/components/Depoimentos";
 import { Sobre } from "@/components/Sobre";
@@ -24,10 +23,9 @@ export default function Home() {
         <Hero />
         <Intro />
         <Servicos />
-        <Eternizacao />
-        <Galeria />
         <Destaque />
         <Depoimentos />
+        <Portfolio />
         <Sobre />
       </main>
       <Rodape />

@@ -9,8 +9,7 @@ import { IconeWhatsapp } from "./icones";
 
 const links = [
   { href: "#servicos", rotulo: "Serviços" },
-  { href: "#eternizacao", rotulo: "Eternização" },
-  { href: "#galeria", rotulo: "Galeria" },
+  { href: "#portfolio", rotulo: "Portfólio" },
   { href: "#sobre", rotulo: "Sobre" },
 ];
 

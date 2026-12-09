@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
 import { Plus } from "lucide-react";
 import { servicos, whats } from "@/content/site";
@@ -13,18 +12,17 @@ export function Servicos() {
     <section id="servicos" aria-labelledby="servicos-titulo" className="cetim relative py-16 md:py-28">
       <div className="mx-auto max-w-[90rem] px-5 md:px-[5vw]">
         <div className="md:grid md:grid-cols-12 md:gap-12">
-          <div className="md:col-span-6">
+          <div className="md:col-span-4">
             <h2
               id="servicos-titulo"
-              className="font-display text-[clamp(2.1rem,8.6vw,4rem)] leading-[1.02] tracking-[-0.015em]"
+              className="font-display text-[clamp(2.1rem,8.6vw,4rem)] leading-[1.02] tracking-[-0.015em] md:sticky md:top-28"
             >
-              Do arco à mesa, <em className="text-salvia-claro">do buquê ao quadro.</em>
+              O que <em className="text-salvia-claro">eu faço</em>
             </h2>
-            <p className="mt-5 max-w-[42ch] text-perola/75">
-              Cinco formas de ter flores no seu casamento — e algumas que continuam com você depois dele.
-            </p>
+          </div>
 
-            <ul className="mt-10 border-t border-perola/15">
+          <div className="md:col-span-8">
+            <ul className="mt-10 border-t border-perola/15 md:mt-0">
               {servicos.map((s) => {
                 const aberto = s.id === ativo;
                 return (
@@ -46,9 +44,6 @@ export function Servicos() {
                           >
                             {s.nome}
                           </span>
-                          <span className="mt-0.5 block text-[0.72rem] uppercase tracking-[0.18em] text-perola/55">
-                            {s.resumo}
-                          </span>
                         </span>
                         <Plus
                           aria-hidden
@@ -60,18 +55,16 @@ export function Servicos() {
                     <div id={`painel-${s.id}`} className="painel" data-aberto={aberto} role="region" aria-label={s.nome}>
                       <div>
                         <div className="pb-7 pl-[2.05rem]">
-                          <div className="relative mb-5 aspect-[4/5] max-h-[62svh] w-full overflow-hidden md:hidden">
-                            <Image
-                              src={s.foto.src}
-                              alt={s.foto.alt}
-                              fill
-                              sizes="90vw"
-                              placeholder="blur"
-                              className="object-cover"
-                              style={{ objectPosition: s.foto.position }}
-                            />
-                          </div>
-                          <p className="max-w-[46ch] text-perola/80">{s.texto}</p>
+                          {s.frase && (
+                            <p className="mb-4 max-w-[34ch] font-display text-[clamp(1.2rem,4.6vw,1.6rem)] leading-snug italic text-champanhe-claro">
+                              {s.frase}
+                            </p>
+                          )}
+                          {s.texto.map((t) => (
+                            <p key={t.slice(0, 24)} className="mb-3 max-w-[52ch] text-[0.97rem] text-perola/80 last:mb-0">
+                              {t}
+                            </p>
+                          ))}
                           <a
                             href={whats(s.mensagem)}
                             target="_blank"
@@ -91,24 +84,6 @@ export function Servicos() {
             </ul>
           </div>
 
-          {/* palco: no desktop a foto acompanha o serviço aberto */}
-          <div className="hidden md:col-span-6 md:block">
-            <div className="sticky top-24 aspect-[4/5] max-h-[calc(100svh-8rem)] w-full overflow-hidden shadow-[0_30px_60px_-30px_rgb(0_0_0/0.7)]">
-              {servicos.map((s) => (
-                <div key={s.id} className="troca absolute inset-0" data-ativa={s.id === ativo}>
-                  <Image
-                    src={s.foto.src}
-                    alt={s.id === ativo ? s.foto.alt : ""}
-                    fill
-                    sizes="45vw"
-                    placeholder="blur"
-                    className="object-cover"
-                    style={{ objectPosition: s.foto.position }}
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     </section>

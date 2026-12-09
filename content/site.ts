@@ -17,7 +17,6 @@ import workDesidratados from "@/assets/fotos/work-desidratados.jpg";
 import workEternizacao from "@/assets/fotos/work-eternizacao.jpg";
 import workFloricultura from "@/assets/fotos/work-floricultura.jpg";
 import retrato from "@/assets/fotos/portrait-circle.jpg";
-import mapa from "@/assets/fotos/mapa-norte-minas.png";
 
 /** Domínio final: defina NEXT_PUBLIC_SITE_URL no Coolify (ex.: https://seudominio.com.br). */
 export const siteUrl = normalizarUrl(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000");
@@ -39,14 +38,14 @@ export const contato = {
 };
 
 /** Link do WhatsApp com mensagem já escrita (a noiva só toca em enviar). */
-export function whats(mensagem = "Olá, Clara! Vim pelo site e quero um orçamento para o meu casamento.") {
+export function whats(mensagem = "Olá, Clarice! Vim pelo site e quero um orçamento.") {
   return `https://wa.me/${contato.whatsappNumero}?text=${encodeURIComponent(mensagem)}`;
 }
 
-/** Provisória: a Clara vai mandar uma versão em resolução maior. Basta trocar o arquivo. */
+/** Provisória: a Clarice vai mandar uma versão em resolução maior. Basta trocar o arquivo. */
 export const heroFoto: Foto = {
   src: claraNoiva,
-  alt: "Clara no dia do próprio casamento, de vestido de renda branca, sorrindo entre arranjos de callas brancas.",
+  alt: "Clarice no dia do próprio casamento, de vestido de renda branca, sorrindo entre arranjos de callas brancas.",
   position: "50% 30%",
 };
 
@@ -65,98 +64,81 @@ export const intro = {
 export type Servico = {
   id: string;
   nome: string;
-  resumo: string;
-  texto: string;
-  foto: Foto;
+  /** Frase de destaque, escrita pela Clarice. */
+  frase?: string;
+  /** Texto explicativo, nas palavras dela (só revisão de digitação). */
+  texto: string[];
   cta: string;
   mensagem: string;
 };
 
+/** Ordem e textos enviados pela Clarice em 09/12/2026. */
 export const servicos: Servico[] = [
   {
     id: "decoracao",
-    nome: "Decoração do casamento",
-    resumo: "Do arco à mesa, cada detalhe",
-    texto:
-      "Da entrada à coroação, do arco à mesa do bolo: decorações personalizadas para o seu casamento, unindo bom gosto e afeto. Também faço aniversários, formaturas e eventos corporativos.",
-    foto: {
-      src: featured,
-      alt: "Mesa de bolo com parede de folhagem, arranjo grande de flores brancas, coral e amarelo e fitas laranja até o chão.",
-      position: "50% 50%",
-    },
+    nome: "Decoração para eventos",
+    frase: "O seu grande dia merece uma decoração à altura da sua história.",
+    texto: [
+      "Aqui na Clara Flores do Campo, cuidamos de cada detalhe do seu grande dia. Atuamos no mercado desde 2023 com decorações personalizadas para casamentos, aniversários e eventos corporativos, unindo bom gosto e elegância.",
+      "Quer transformar o seu evento em uma experiência única? Clique no botão abaixo e solicite o seu orçamento. Será um prazer te atender!",
+    ],
     cta: "Quero essa decoração",
-    mensagem: "Olá, Clara! Quero um orçamento de decoração para o meu casamento.",
-  },
-  {
-    id: "buques",
-    nome: "Buquês de noiva",
-    resumo: "Noiva, madrinhas e mães",
-    texto:
-      "Amarrados um a um, para a noiva, as madrinhas e as mães. Cada buquê carrega uma história — e o próximo pode ser o seu.",
-    foto: {
-      src: workBuques,
-      alt: "Noiva com buquê de rosas brancas ao lado do noivo, em frente a arranjos de callas.",
-    },
-    cta: "Quero o meu buquê",
-    mensagem: "Olá, Clara! Quero saber sobre o buquê de noiva para o meu casamento.",
+    mensagem: "Olá, Clarice! Quero um orçamento de decoração para o meu evento.",
   },
   {
     id: "floricultura",
     nome: "Floricultura ao vivo",
-    resumo: "As flores da festa viram lembrança",
-    texto:
-      "Durante a festa, monto buquês com as flores do seu próprio casamento para entregar aos convidados. Elas não vão para o lixo: viram lembrança afetiva.",
-    foto: {
-      src: workFloricultura,
-      alt: "Duas floristas de avental montando buquês de callas na mesa durante o evento.",
-      position: "50% 42%",
-    },
+    frase: "Mais do que flores, oferecemos amor, delicadeza e momentos especiais em cada criação.",
+    texto: [
+      "A floricultura ao vivo é uma forma de reaproveitar as flores do seu próprio evento para montar buquês e entregar aos seus convidados. Assim, as flores não são jogadas fora e viram uma lembrança afetiva.",
+      "Montamos os buquês na hora do seu evento, e o seu convidado pode acompanhar de pertinho como tudo é feito.",
+    ],
     cta: "Quero na minha festa",
-    mensagem: "Olá, Clara! Quero saber sobre a floricultura ao vivo para o meu casamento.",
+    mensagem: "Olá, Clarice! Quero saber sobre a floricultura ao vivo para o meu evento.",
+  },
+  {
+    id: "buques",
+    nome: "Buquês para noiva",
+    frase: "Cada buquê que sai daqui carrega uma história, e o próximo pode ser o seu.",
+    texto: ["Buquês amarrados um a um, feitos para a noiva."],
+    cta: "Quero o meu buquê",
+    mensagem: "Olá, Clarice! Quero saber sobre o buquê de noiva para o meu casamento.",
   },
   {
     id: "desidratados",
-    nome: "Arranjos desidratados",
-    resumo: "Flores que duram anos",
-    texto:
-      "Flores naturais secas, sem água na composição, que duram no mínimo dois anos. Para decorar a casa nova ou presentear quem esteve com você.",
-    foto: {
-      src: workDesidratados,
-      alt: "Arranjo de flores desidratadas em tons de laranja e creme, em vaso de cerâmica sobre bandeja dourada.",
-      position: "50% 55%",
-    },
+    nome: "Arranjos naturais desidratados",
+    texto: [
+      "As flores naturais desidratadas, ou flores secas, são flores naturais que não têm água em sua composição. Seguindo as recomendações que passo, o seu arranjo pode ter durabilidade mínima de dois anos.",
+      "Fala se não é uma ideia legal? Além de naturais, elas deixam o seu ambiente ainda mais harmônico, e por muitos anos.",
+    ],
     cta: "Quero um arranjo",
-    mensagem: "Olá, Clara! Quero saber sobre os arranjos desidratados.",
+    mensagem: "Olá, Clarice! Quero saber sobre os arranjos desidratados.",
   },
   {
     id: "eternizacao",
-    nome: "Eternização do buquê",
-    resumo: "O buquê vira uma joia",
-    texto:
-      "Secagem e quadro floral: o seu buquê guardado sob vidro, com a cor e a forma preservadas. Elegante e atemporal.",
-    foto: {
-      src: workEternizacao,
-      alt: "Buquê eternizado em quadro de vidro, em bordô, amarelo e verde, com o medalhão da marca.",
-    },
+    nome: "Eternização de buquês",
+    frase: "Um pedacinho do seu grande dia pode virar memória, e você poderá guardá-lo para sempre.",
+    texto: [
+      "A eternização do seu buquê é uma técnica que consiste em retirar toda a água presente nas flores e deixá-las sequinhas, preservando sua cor e formato.",
+      "Após todo o processo, elas são guardadas em um quadro floral, transformando o seu buquê em uma joia, ainda mais elegante e atemporal.",
+    ],
     cta: "Quero eternizar",
-    mensagem: "Olá, Clara! Quero eternizar o meu buquê de noiva.",
+    mensagem: "Olá, Clarice! Quero eternizar o meu buquê de noiva.",
   },
 ];
 
-export const eternizacao = {
-  antes: { src: diptychA, alt: "Noiva de costas segurando o buquê, com fita de cetim e pingentes de pérola." } satisfies Foto,
-  depois: { src: diptychB, alt: "Quadro de vidro com buquê eternizado em tons de creme, com pérolas e o medalhão da marca." } satisfies Foto,
-  passos: [
-    { titulo: "Secagem", texto: "Retiro toda a água das flores, preservando a cor e a forma." },
-    { titulo: "Composição", texto: "As flores são montadas num quadro floral, sob vidro." },
-    { titulo: "Para sempre", texto: "O buquê vira uma joia na parede da sua casa." },
-  ],
-};
-
-export const galeria: Foto[] = [
+/** Portfólio: fotos de todos os trabalhos, misturadas, sem destacar um serviço. Trocar pelas fotos que a Clarice enviar. */
+export const portfolio: Foto[] = [
+  { src: featured, alt: "Mesa de bolo com parede de folhagem, arranjo grande de flores brancas, coral e amarelo e fitas laranja até o chão." },
   { src: car02, alt: "Noiva segurando buquê de girassóis amarelos e rosas brancas." },
-  { src: car01, alt: "Buquê de rosas brancas apoiado em uma cadeira branca." },
+  { src: workEternizacao, alt: "Buquê eternizado em quadro de vidro, em bordô, amarelo e verde, com o medalhão da marca." },
+  { src: workFloricultura, alt: "Duas floristas de avental montando buquês de callas na mesa durante o evento." },
   { src: car03, alt: "Três arranjos de flores desidratadas vistos de cima, em tons de rosa, amarelo e pêssego." },
+  { src: workBuques, alt: "Noiva com buquê de rosas brancas ao lado do noivo, em frente a arranjos de callas." },
+  { src: diptychA, alt: "Noiva de costas segurando o buquê, com fita de cetim e pingentes de pérola." },
+  { src: workDesidratados, alt: "Arranjo de flores desidratadas em tons de laranja e creme, em vaso de cerâmica sobre bandeja dourada." },
+  { src: car01, alt: "Buquê de rosas brancas apoiado em uma cadeira branca." },
+  { src: diptychB, alt: "Quadro de vidro com buquê eternizado em tons de creme, com pérolas e o medalhão da marca." },
   { src: car04, alt: "Mão segurando arranjo de flores desidratadas em tons de rosa e lilás, em cachepô." },
 ];
 
@@ -166,7 +148,7 @@ export const destaque: Foto[] = [
 ];
 
 /**
- * Depoimentos reais, transcritos dos prints que a Clara enviou (dez/2026).
+ * Depoimentos reais, transcritos dos prints que a Clarice enviou (dez/2026).
  * Pendente: confirmar com cada noiva a autorização para usar o primeiro nome.
  */
 export type Depoimento = {
@@ -174,7 +156,7 @@ export type Depoimento = {
   texto: string;
   /** Primeiro nome, só com autorização da noiva. Sem autorização: "Noiva". */
   nome: string;
-  /** O que a Clara fez para ela. */
+  /** O que a Clarice fez para ela. */
   servico: string;
   quando?: string;
 };
@@ -229,20 +211,9 @@ export const depoimentos: Depoimento[] = [
 ];
 
 export const sobre = {
-  retrato: { src: retrato, alt: "Clara, de camisa branca, segurando um quadro com um buquê eternizado." } satisfies Foto,
-  mapa: {
-    src: mapa,
-    alt: "Mapa do Norte de Minas com Januária, São João da Ponte, Montes Claros, Curvelo, Manga, Capelinha, Almenara e São Francisco marcadas.",
-  } satisfies Foto,
+  retrato: { src: retrato, alt: "Clarice, de camisa branca, segurando um quadro com um buquê eternizado." } satisfies Foto,
   paragrafos: [
-    "Sou Clara, natural de São João da Ponte (MG) e engenheira agrônoma. Estou no mercado como designer floral desde 2023, mas a minha paixão por flores vem desde pequena, quando ficava até tarde reorganizando as roseiras da minha mãe no jardim de casa.",
-    "Sou apaixonada pelo que faço. Ser designer floral é um prazer — é aqui que me encontro todas as vezes que pego em uma flor. E é como sempre digo: aqui tudo são flores.",
-    "Hoje trabalho de casamentos a formaturas, de chás a confraternizações, em Januária e no Norte de Minas. E, para além do dia, ficam os arranjos desidratados e a eternização dos buquês — porque uma memória boa não precisa acabar com a festa.",
-  ],
-  locais: [
-    { rotulo: "Base", valor: "Januária, MG" },
-    { rotulo: "Origem", valor: "São João da Ponte, MG" },
-    { rotulo: "Região", valor: "Norte de Minas" },
-    { rotulo: "Outras cidades", valor: "Sob consulta" },
+    "Sou Clarice, natural de São João da Ponte (MG) e engenheira agrônoma. Estou no mercado como designer floral desde 2023, mas a minha paixão por flores vem desde pequena, quando ficava até tarde da noite regando as roseiras de mamãe no jardim de casa.",
+    "Sou apaixonada pelo que faço. Ser designer floral é um prazer — é aqui que me encontro todas as vezes que pego em uma flor. E é como sempre digo: aqui tudo são flores!",
   ],
 };

@@ -12,12 +12,8 @@ export function Intro() {
             id="intro-titulo"
             className="font-display text-[clamp(2.1rem,8.6vw,4rem)] leading-[1.02] tracking-[-0.015em] text-musgo-900"
           >
-            O seu grande dia merece uma decoração <em className="text-salvia">à altura</em> da sua história.
+            Cada flor conta uma história, <em className="text-salvia">cada evento eterniza um momento.</em>
           </h2>
-          <p className="mt-6 max-w-[44ch] text-[1.02rem] text-tinta-suave">
-            Decorações personalizadas para casamentos em Januária e no Norte de Minas, unindo bom gosto e afeto. Do
-            arco à mesa do bolo, cada detalhe do seu grande dia é cuidado por aqui.
-          </p>
           <a
             href="#servicos"
             className="linha mt-6 inline-flex min-h-11 items-center text-[0.78rem] uppercase tracking-[0.2em] text-musgo-700"

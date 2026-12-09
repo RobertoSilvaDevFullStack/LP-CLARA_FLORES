@@ -23,9 +23,9 @@ const pinyon = Pinyon_Script({
   display: "swap",
 });
 
-const titulo = "Clara Flores do Campo — Decoração de casamento e buquê de noiva em Januária, MG";
+const titulo = "Clara Flores do Campo — Designer floral e decoração de eventos em Januária, MG";
 const descricao =
-  "Designer floral para casamentos em Januária e no Norte de Minas: decoração do casamento, buquês de noiva, floricultura ao vivo, arranjos desidratados e eternização do buquê.";
+  "Designer floral e decoração em Januária, Minas Gerais: decoração para casamentos e eventos, buquês para noiva, floricultura ao vivo, arranjos naturais desidratados e eternização de buquês.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: "/",
     siteName: "Clara Flores do Campo",
-    title: "Clara Flores do Campo — Designer floral para casamentos",
-    description: "Decoração de casamento, buquês e eternização de buquês em Januária e no Norte de Minas.",
+    title: "Clara Flores do Campo — Designer floral e decoração",
+    description: "Decoração para eventos, buquês para noivas, eternização de buquês e arranjos naturais desidratados. Januária, MG.",
   },
   robots: { index: true, follow: true },
 };
@@ -65,8 +65,9 @@ const jsonLd = {
     addressRegion: "MG",
     addressCountry: "BR",
   },
-  areaServed: ["Januária", "São João da Ponte", "Montes Claros", "Norte de Minas"],
-  founder: { "@type": "Person", name: "Clara", jobTitle: "Designer floral e engenheira agrônoma" },
+  // a área de atendimento fica só aqui (para o Google): na tela, a Clarice quer apenas "Januária, Minas Gerais"
+  areaServed: ["Januária", "Montes Claros", "Janaúba", "Jaíba", "São João da Ponte", "Norte de Minas", "Minas Gerais"],
+  founder: { "@type": "Person", name: "Clarice", jobTitle: "Designer floral e engenheira agrônoma" },
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],

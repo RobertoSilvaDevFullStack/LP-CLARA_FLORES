@@ -5,13 +5,13 @@ export const dynamic = "force-static";
 export function GET() {
   const corpo = `# Clara Flores do Campo
 
-> Designer floral e decoradora de casamentos em Januária (MG), atendendo o Norte de Minas desde 2023. Clara é engenheira agrônoma.
+> Designer floral e decoração de eventos em Januária (MG), desde 2023. Clara Flores do Campo é a marca de Clarice, designer floral e engenheira agrônoma.
 
 ## Serviços
-${servicos.map((s) => `- ${s.nome}: ${s.texto}`).join("\n")}
+${servicos.map((s) => `- ${s.nome}: ${s.texto.join(" ")}`).join("\n")}
 
 ## Atendimento
-- Base: Januária, MG. Também São João da Ponte e Norte de Minas; outras cidades sob consulta.
+- Base: Januária, MG. Atende o Norte de Minas (Montes Claros, Janaúba, Jaíba e região) e outras cidades sob consulta.
 - Orçamento pelo WhatsApp: ${contato.whatsappVisivel} (https://wa.me/${contato.whatsappNumero})
 - Instagram: https://instagram.com/${contato.instagram}
 - E-mail: ${contato.email}

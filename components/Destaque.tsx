@@ -57,10 +57,7 @@ export function Destaque() {
         >
           Unindo bom gosto e afeto.
         </h2>
-        <div className="mt-6 flex flex-wrap items-end justify-between gap-6">
-          <p className="max-w-[40ch] text-perola/80">
-            Casamentos à noite, sob lanternas e varais de luz, em Januária e região. Cada detalhe cuidado por aqui.
-          </p>
+        <div className="mt-6 flex">
           <div className="-mx-3 flex" role="group" aria-label="Escolher foto">
             {destaque.map((f, k) => (
               <button

@@ -23,7 +23,7 @@ export function Rodape() {
           className="mt-8 flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-perola px-8 text-[0.82rem] uppercase tracking-[0.18em] text-musgo-900 shadow-[0_18px_40px_-20px_rgb(0_0_0/0.8)] transition-colors hover:bg-champanhe-claro sm:inline-flex sm:w-auto"
         >
           <IconeWhatsapp className="size-5" />
-          Falar com a Clara
+          Falar com a Clarice
         </a>
 
         <div className="mt-16 grid gap-10 border-t border-perola/15 pt-10 md:grid-cols-12">
@@ -53,9 +53,7 @@ export function Rodape() {
           <div className="md:col-span-3">
             <h3 className="text-[0.7rem] uppercase tracking-[0.2em] text-perola/55">Onde me achar</h3>
             <p className="mt-3 text-perola/85">
-              Januária · MG
-              <br />
-              Norte de Minas
+              Januária, Minas Gerais
               <br />
               <span className="text-perola/60">{contato.horario}</span>
             </p>

@@ -10,17 +10,14 @@ export function Hero() {
     >
       <div className="mx-auto grid w-full max-w-[90rem] gap-8 px-5 md:px-[5vw] lg:grid-cols-12 lg:items-center lg:gap-16">
         <div className="lg:col-span-7">
-          <p className="text-[0.72rem] uppercase tracking-[0.24em] text-champanhe-claro">
-            Januária · Norte de Minas
-          </p>
-          <h1 className="mt-5 font-display text-[clamp(3.6rem,18vw,8rem)] leading-[0.86] font-normal tracking-[-0.025em]">
+          <h1 className="font-display text-[clamp(3.6rem,18vw,8rem)] leading-[0.86] font-normal tracking-[-0.025em]">
             Clara Flores
           </h1>
           <p className="mt-4 max-w-[18ch] font-display text-[clamp(1.6rem,6.6vw,3rem)] leading-[1.08] italic text-salvia-claro">
-            Designer floral para casamentos
+            Designer floral e decoração
           </p>
           <p className="mt-6 max-w-[40ch] text-[1rem] leading-relaxed text-perola/80 md:text-[1.1rem]">
-            Decoração, buquês e flores que ficam depois da festa. Januária e Norte de Minas.
+            Decoração para eventos, buquês para noivas, eternização de buquês e arranjos naturais desidratados.
           </p>
         </div>
 
