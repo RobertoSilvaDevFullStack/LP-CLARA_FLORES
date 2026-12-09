@@ -8,7 +8,6 @@ import mesaOndulada from "@/assets/fotos/mesa-ondulada-arvore.jpg";
 import noiteMesasLanternas from "@/assets/fotos/noite-mesas-lanternas.jpg";
 import altarCortinasCallas from "@/assets/fotos/altar-cortinas-callas.jpg";
 import mesaDoces from "@/assets/fotos/mesa-doces-flores.jpg";
-import quadroBuqueClaro from "@/assets/fotos/quadro-buque-claro.jpg";
 import arranjoVaso from "@/assets/fotos/arranjo-desidratado-vaso.jpg";
 import quadroBuqueEscuro from "@/assets/fotos/quadro-buque-escuro.jpg";
 import arranjoMao from "@/assets/fotos/arranjo-desidratado-mao.jpg";
@@ -28,8 +27,6 @@ import arranjoRosaAmareloMao from "@/assets/fotos/arranjo-rosa-amarelo-mao.jpg";
 import tresArranjos from "@/assets/fotos/tres-arranjos-desidratados.jpg";
 import arranjoVasoRosa from "@/assets/fotos/arranjo-desidratado-vaso-rosa.jpg";
 import quadroBuqueRosas from "@/assets/fotos/quadro-buque-rosas-brancas.jpg";
-import floriculturaAventais from "@/assets/fotos/floricultura-aventais.jpg";
-import avental from "@/assets/fotos/avental-logo-buque.jpg";
 import velasIgreja from "@/assets/fotos/velas-corredor-igreja.jpg";
 import casalBuqueAzul from "@/assets/fotos/casal-buque-azul.jpg";
 import floresDetalhe from "@/assets/fotos/flores-coloridas-detalhe.jpg";
@@ -145,7 +142,6 @@ export const servicos: Servico[] = [
 /** Portfólio: fotos de todos os trabalhos, misturadas, sem destacar um serviço. */
 export const portfolio: Foto[] = [
   { src: mesaDoces, alt: "Mesa de doces e salgados sobre madeira, cercada por flores laranja, amarelas e rosa." },
-  { src: quadroBuqueClaro, alt: "Buquê eternizado em quadro com moldura de vidro, em tons de creme, com o medalhão da marca." },
   { src: casalBuqueNoite, alt: "Noiva de renda e véu com buquê de cravos brancos, ao lado do noivo, diante da mesa do bolo com callas." },
   { src: arranjoMao, alt: "Mão segurando arranjo de flores desidratadas em tons de laranja e azul, em cachepô." },
   { src: noivaCostasCallas, alt: "Noiva de costas, com véu longo, diante de uma mesa de vidro com callas brancas." },
@@ -153,7 +149,6 @@ export const portfolio: Foto[] = [
   { src: igrejaCorredorCallas, alt: "Corredor de igreja com tapete branco e callas brancas nas laterais dos bancos." },
   { src: quadroBuqueEscuro, alt: "Buquê eternizado em quadro branco profundo, em bordô, amarelo e verde." },
   { src: noivaGirassois, alt: "Noiva de roupão de cetim segurando buquê de girassóis e rosas brancas." },
-  { src: floriculturaAventais, alt: "Dois floristas de avental verde com a marca, mostrando buquês de callas embrulhados em papel, na floricultura ao vivo." },
   { src: arranjoVaso, alt: "Arranjo de flores desidratadas em tons de laranja em vaso de cerâmica, à luz do fim da tarde." },
   { src: noivaPerfilBuqueAzul, alt: "Noiva de perfil, de vestido branco, segurando buquê de flores desidratadas azuis e creme com terço." },
   { src: igrejaNoivaAltar, alt: "Noiva caminhando pelo corredor da igreja, decorada com arranjos de flores brancas." },
@@ -161,7 +156,6 @@ export const portfolio: Foto[] = [
   { src: callasNoVaso, alt: "Callas brancas em vaso de vidro sobre a mesa." },
   { src: quadroBuqueRosas, alt: "Buquê de rosas e astromélias brancas eternizado em quadro com fundo de madeira clara." },
   { src: noivaBuqueBranco, alt: "Noiva de vestido branco segurando buquê de flores brancas." },
-  { src: avental, alt: "Avental verde bordado com a logo Clara Flores do Campo e buquê de flores brancas embrulhado em papel." },
   { src: arranjoVasoRosa, alt: "Arranjo de flores desidratadas em rosa, creme e laranja, em vaso canelado sobre a mesa." },
   { src: noivaPretoEBranco, alt: "Noiva de véu e renda segurando o buquê, em preto e branco." },
   { src: noivaVestidoAzulado, alt: "Noiva de vestido branco, vista de lado, segurando buquê de flores brancas." },
