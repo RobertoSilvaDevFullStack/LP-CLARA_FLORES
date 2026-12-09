@@ -17,9 +17,9 @@ export function Depoimentos() {
       <div className="mx-auto grid max-w-[90rem] gap-10 px-5 md:px-[5vw] lg:grid-cols-12 lg:items-end lg:gap-16">
         <h2
           id="depo-titulo"
-          className="max-w-[18ch] font-display text-[clamp(2.1rem,8.6vw,4rem)] leading-[1.02] tracking-[-0.015em] lg:col-span-5"
+          className="max-w-[22ch] font-display text-[clamp(2.1rem,8.6vw,4rem)] leading-[1.02] tracking-[-0.015em] lg:col-span-5"
         >
-          Depoimentos <em className="text-salvia-claro">de clientes</em>
+          Depoimentos <em className="text-salvia-claro">sobre o nosso trabalho</em>
         </h2>
 
         <figure className="border-l border-champanhe/60 pl-5 md:pl-8 lg:col-span-7">
