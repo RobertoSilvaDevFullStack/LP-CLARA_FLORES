@@ -1,50 +1,40 @@
 import Image from "next/image";
 import { intro } from "@/content/site";
 
+/* foto de fundo com o texto por cima, no mesmo formato do carrossel "Unindo bom gosto e afeto" */
 export function Intro() {
   return (
-    <section aria-labelledby="intro-titulo" className="trilho bg-perola py-16 md:py-28">
-      <div className="mx-auto grid max-w-[90rem] gap-10 pr-5 pl-10 md:grid-cols-12 md:items-center md:gap-12 md:pr-[5vw] md:pl-[calc(5vw+3.5rem)]">
-        <div className="md:col-span-5">
-          {/* top automático: o alfinete fica na altura do título, preso no trilho da seção */}
-          <span className="alfinete perola mt-3 md:mt-5" aria-hidden />
-          <h2
-            id="intro-titulo"
-            className="font-display text-[clamp(2.1rem,8.6vw,4rem)] leading-[1.02] tracking-[-0.015em] text-musgo-900"
-          >
-            Cada flor conta uma história, <em className="text-salvia">cada evento eterniza um momento.</em>
-          </h2>
-          <a
-            href="#servicos"
-            className="linha mt-6 inline-flex min-h-11 items-center text-[0.78rem] uppercase tracking-[0.2em] text-musgo-700"
-          >
-            Ver o que eu faço
-          </a>
-        </div>
+    <section
+      aria-labelledby="intro-titulo"
+      className="relative isolate flex min-h-[78svh] items-end overflow-hidden bg-musgo-950 md:min-h-[100svh]"
+    >
+      <Image
+        src={intro.foto.src}
+        alt={intro.foto.alt}
+        fill
+        sizes="(max-width: 767px) 260vw, 100vw"
+        placeholder="blur"
+        className="-z-20 object-cover"
+        style={{ objectPosition: intro.foto.position }}
+      />
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,rgb(18_22_14/0.94)_0%,rgb(18_22_14/0.74)_38%,rgb(18_22_14/0)_72%)]"
+      />
 
-        <div className="relative md:col-span-7">
-          <div className="veu aspect-[4/5] w-[84%] md:w-[78%]">
-            <Image
-              src={intro.fotoPrincipal.src}
-              alt={intro.fotoPrincipal.alt}
-              fill
-              sizes="(min-width: 768px) 40vw, 80vw"
-              placeholder="blur"
-              className="object-cover"
-              style={{ objectPosition: intro.fotoPrincipal.position }}
-            />
-          </div>
-          <div className="veu absolute right-0 bottom-[-1.5rem] aspect-[4/3] w-[58%] border-[6px] border-perola shadow-[0_18px_40px_-18px_rgb(18_22_14/0.6)] md:bottom-[-2.5rem] md:w-[50%] md:border-8">
-            <Image
-              src={intro.fotoDetalhe.src}
-              alt={intro.fotoDetalhe.alt}
-              fill
-              sizes="(min-width: 768px) 28vw, 55vw"
-              placeholder="blur"
-              className="object-cover"
-            />
-          </div>
-        </div>
+      <div className="mx-auto w-full max-w-[90rem] px-5 pb-10 text-perola md:px-[5vw] md:pb-16">
+        <h2
+          id="intro-titulo"
+          className="max-w-[18ch] font-display text-[clamp(2.1rem,8.6vw,4.5rem)] leading-[1.02] tracking-[-0.015em]"
+        >
+          Cada flor conta uma história, <em className="text-salvia-claro">cada evento eterniza um momento.</em>
+        </h2>
+        <a
+          href="#servicos"
+          className="linha mt-6 inline-flex min-h-11 items-center text-[0.78rem] uppercase tracking-[0.2em] text-perola/90"
+        >
+          Ver o que eu faço
+        </a>
       </div>
     </section>
   );

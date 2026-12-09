@@ -11,7 +11,7 @@ export function Sobre() {
             id="sobre-titulo"
             className="font-display text-[clamp(2.1rem,8.6vw,4rem)] leading-[1.02] tracking-[-0.015em] text-musgo-900"
           >
-            Engenheira agrônoma. <em className="text-salvia">Designer floral.</em>
+            Conheça um pouco <em className="text-salvia">da minha história</em>
           </h2>
 
           {/* mesma distribuição da versão anterior: retrato redondo com o texto contornando */}

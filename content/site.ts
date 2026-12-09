@@ -30,6 +30,9 @@ import arranjoVasoRosa from "@/assets/fotos/arranjo-desidratado-vaso-rosa.jpg";
 import quadroBuqueRosas from "@/assets/fotos/quadro-buque-rosas-brancas.jpg";
 import floriculturaAventais from "@/assets/fotos/floricultura-aventais.jpg";
 import avental from "@/assets/fotos/avental-logo-buque.jpg";
+import velasIgreja from "@/assets/fotos/velas-corredor-igreja.jpg";
+import casalBuqueAzul from "@/assets/fotos/casal-buque-azul.jpg";
+import floresDetalhe from "@/assets/fotos/flores-coloridas-detalhe.jpg";
 
 /** Domínio final: defina NEXT_PUBLIC_SITE_URL no Coolify (ex.: https://seudominio.com.br). */
 export const siteUrl = normalizarUrl(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000");
@@ -63,14 +66,10 @@ export const heroFoto: Foto = {
 };
 
 export const intro = {
-  fotoPrincipal: {
-    src: decoracaoMesaBolo,
-    alt: "Mesa de bolo de casamento sob lustres de palha, com parede de folhagem e arranjo grande de flores coloridas.",
-    position: "50% 55%",
-  } satisfies Foto,
-  fotoDetalhe: {
-    src: buqueCravosMesa,
-    alt: "Buquê redondo de cravos brancos sobre a mesa, com o terço da noiva ao lado.",
+  foto: {
+    src: mesaRedondaCallas,
+    alt: "Mesa redonda com toalha clara, taças e vaso de callas brancas, em festa ao ar livre com varal de luzes.",
+    position: "50% 60%",
   } satisfies Foto,
 };
 
@@ -166,12 +165,16 @@ export const portfolio: Foto[] = [
   { src: arranjoVasoRosa, alt: "Arranjo de flores desidratadas em rosa, creme e laranja, em vaso canelado sobre a mesa." },
   { src: noivaPretoEBranco, alt: "Noiva de véu e renda segurando o buquê, em preto e branco." },
   { src: noivaVestidoAzulado, alt: "Noiva de vestido branco, vista de lado, segurando buquê de flores brancas." },
+  { src: floresDetalhe, alt: "Detalhe de arranjo com flores laranja, brancas, amarelas e lilás." },
+  { src: casalBuqueAzul, alt: "Noiva segurando buquê de flores desidratadas azuis e creme, de braços dados com o noivo." },
+  { src: velasIgreja, alt: "Velas em cilindros de vidro ao longo do corredor da igreja, à noite." },
+  { src: buqueCravosMesa, alt: "Buquê redondo de cravos brancos sobre a mesa, com o terço da noiva ao lado." },
 ];
 
 /** Carrossel "Unindo bom gosto e afeto". */
 export const destaque: Foto[] = [
   { src: mesaOndulada, alt: "Mesa ondulada branca cheia de arranjos de flores brancas e doces, sob uma árvore iluminada à noite.", position: "50% 55%" },
-  { src: mesaRedondaCallas, alt: "Mesa redonda com toalha clara, taças e vaso de callas brancas, em festa ao ar livre com varal de luzes.", position: "50% 60%" },
+  { src: decoracaoMesaBolo, alt: "Mesa de bolo de casamento sob lustres de palha, com parede de folhagem e arranjo grande de flores coloridas.", position: "50% 60%" },
   { src: altarCortinasCallas, alt: "Altar ao ar livre com cortinas claras, lustres e fileiras de callas brancas sobre a mesa do bolo.", position: "50% 55%" },
   { src: banquetePalco, alt: "Mesas longas com arranjos de flores e velas, com lanternas no alto e um músico no palco ao fundo.", position: "50% 62%" },
   { src: noiteMesasLanternas, alt: "Salão ao ar livre à noite, com mesas redondas, arranjos de flores e lanternas penduradas.", position: "50% 60%" },
