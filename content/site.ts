@@ -19,6 +19,17 @@ import callasNoVaso from "@/assets/fotos/callas-no-vaso.jpg";
 import igrejaCorredorCallas from "@/assets/fotos/igreja-corredor-callas.jpg";
 import igrejaNoivaAltar from "@/assets/fotos/igreja-noiva-altar.jpg";
 import noivaPretoEBranco from "@/assets/fotos/noiva-preto-e-branco.jpg";
+import mesaRedondaCallas from "@/assets/fotos/mesa-redonda-callas.jpg";
+import banquetePalco from "@/assets/fotos/banquete-palco-musica.jpg";
+import casalBuqueNoite from "@/assets/fotos/casal-buque-noite.jpg";
+import noivaPerfilBuqueAzul from "@/assets/fotos/noiva-perfil-buque-azul.jpg";
+import noivaGirassois from "@/assets/fotos/noiva-girassois.jpg";
+import arranjoRosaAmareloMao from "@/assets/fotos/arranjo-rosa-amarelo-mao.jpg";
+import tresArranjos from "@/assets/fotos/tres-arranjos-desidratados.jpg";
+import arranjoVasoRosa from "@/assets/fotos/arranjo-desidratado-vaso-rosa.jpg";
+import quadroBuqueRosas from "@/assets/fotos/quadro-buque-rosas-brancas.jpg";
+import floriculturaAventais from "@/assets/fotos/floricultura-aventais.jpg";
+import avental from "@/assets/fotos/avental-logo-buque.jpg";
 
 /** Domínio final: defina NEXT_PUBLIC_SITE_URL no Coolify (ex.: https://seudominio.com.br). */
 export const siteUrl = normalizarUrl(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000");
@@ -136,14 +147,23 @@ export const servicos: Servico[] = [
 export const portfolio: Foto[] = [
   { src: mesaDoces, alt: "Mesa de doces e salgados sobre madeira, cercada por flores laranja, amarelas e rosa." },
   { src: quadroBuqueClaro, alt: "Buquê eternizado em quadro com moldura de vidro, em tons de creme, com o medalhão da marca." },
-  { src: noivaCostasCallas, alt: "Noiva de costas, com véu longo, diante de uma mesa de vidro com callas brancas." },
+  { src: casalBuqueNoite, alt: "Noiva de renda e véu com buquê de cravos brancos, ao lado do noivo, diante da mesa do bolo com callas." },
   { src: arranjoMao, alt: "Mão segurando arranjo de flores desidratadas em tons de laranja e azul, em cachepô." },
+  { src: noivaCostasCallas, alt: "Noiva de costas, com véu longo, diante de uma mesa de vidro com callas brancas." },
+  { src: tresArranjos, alt: "Três arranjos de flores desidratadas em vasos brancos, em tons de vermelho, amarelo, lilás e pêssego." },
   { src: igrejaCorredorCallas, alt: "Corredor de igreja com tapete branco e callas brancas nas laterais dos bancos." },
-  { src: arranjoVaso, alt: "Arranjo de flores desidratadas em tons de laranja em vaso de cerâmica, à luz do fim da tarde." },
-  { src: noivaBuqueBranco, alt: "Noiva de vestido branco segurando buquê de flores brancas." },
   { src: quadroBuqueEscuro, alt: "Buquê eternizado em quadro branco profundo, em bordô, amarelo e verde." },
+  { src: noivaGirassois, alt: "Noiva de roupão de cetim segurando buquê de girassóis e rosas brancas." },
+  { src: floriculturaAventais, alt: "Dois floristas de avental verde com a marca, mostrando buquês de callas embrulhados em papel, na floricultura ao vivo." },
+  { src: arranjoVaso, alt: "Arranjo de flores desidratadas em tons de laranja em vaso de cerâmica, à luz do fim da tarde." },
+  { src: noivaPerfilBuqueAzul, alt: "Noiva de perfil, de vestido branco, segurando buquê de flores desidratadas azuis e creme com terço." },
   { src: igrejaNoivaAltar, alt: "Noiva caminhando pelo corredor da igreja, decorada com arranjos de flores brancas." },
+  { src: arranjoRosaAmareloMao, alt: "Mão segurando arranjo de flores desidratadas em rosa, amarelo e pink, em vaso branco." },
   { src: callasNoVaso, alt: "Callas brancas em vaso de vidro sobre a mesa." },
+  { src: quadroBuqueRosas, alt: "Buquê de rosas e astromélias brancas eternizado em quadro com fundo de madeira clara." },
+  { src: noivaBuqueBranco, alt: "Noiva de vestido branco segurando buquê de flores brancas." },
+  { src: avental, alt: "Avental verde bordado com a logo Clara Flores do Campo e buquê de flores brancas embrulhado em papel." },
+  { src: arranjoVasoRosa, alt: "Arranjo de flores desidratadas em rosa, creme e laranja, em vaso canelado sobre a mesa." },
   { src: noivaPretoEBranco, alt: "Noiva de véu e renda segurando o buquê, em preto e branco." },
   { src: noivaVestidoAzulado, alt: "Noiva de vestido branco, vista de lado, segurando buquê de flores brancas." },
 ];
@@ -151,8 +171,10 @@ export const portfolio: Foto[] = [
 /** Carrossel "Unindo bom gosto e afeto". */
 export const destaque: Foto[] = [
   { src: mesaOndulada, alt: "Mesa ondulada branca cheia de arranjos de flores brancas e doces, sob uma árvore iluminada à noite.", position: "50% 55%" },
-  { src: noiteMesasLanternas, alt: "Salão ao ar livre à noite, com mesas redondas, arranjos de flores e lanternas penduradas.", position: "50% 60%" },
+  { src: mesaRedondaCallas, alt: "Mesa redonda com toalha clara, taças e vaso de callas brancas, em festa ao ar livre com varal de luzes.", position: "50% 60%" },
   { src: altarCortinasCallas, alt: "Altar ao ar livre com cortinas claras, lustres e fileiras de callas brancas sobre a mesa do bolo.", position: "50% 55%" },
+  { src: banquetePalco, alt: "Mesas longas com arranjos de flores e velas, com lanternas no alto e um músico no palco ao fundo.", position: "50% 62%" },
+  { src: noiteMesasLanternas, alt: "Salão ao ar livre à noite, com mesas redondas, arranjos de flores e lanternas penduradas.", position: "50% 60%" },
 ];
 
 /**
