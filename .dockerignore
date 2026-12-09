@@ -8,3 +8,5 @@ Dockerfile
 .claude
 .env*
 *.tsbuildinfo
+assets/fotos-hd
+assets/logos

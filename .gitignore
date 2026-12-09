@@ -43,3 +43,7 @@ next-env.d.ts
 # local
 /_versao-anterior
 /.claude
+
+# originais pesados (fotos HD e logos de teste): ficam só na máquina, o site usa as cópias otimizadas em assets/fotos
+/assets/fotos-hd
+/assets/logos

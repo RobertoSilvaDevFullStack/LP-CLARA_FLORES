@@ -19,7 +19,7 @@ export function Depoimentos() {
           id="depo-titulo"
           className="max-w-[18ch] font-display text-[clamp(2.1rem,8.6vw,4rem)] leading-[1.02] tracking-[-0.015em] lg:col-span-5"
         >
-          Palavras de quem casou <em className="text-salvia-claro">com as nossas flores.</em>
+          Depoimentos <em className="text-salvia-claro">de clientes</em>
         </h2>
 
         <figure className="border-l border-champanhe/60 pl-5 md:pl-8 lg:col-span-7">

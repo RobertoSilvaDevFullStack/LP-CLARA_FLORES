@@ -1,22 +1,24 @@
 import type { StaticImageData } from "next/image";
 
 import claraNoiva from "@/assets/fotos/clara-noiva.jpg";
-import featured from "@/assets/fotos/featured.jpg";
-import featured2 from "@/assets/fotos/featured-2.jpg";
-import featured3 from "@/assets/fotos/featured-3.jpg";
-import featured4 from "@/assets/fotos/featured-4.jpg";
-import car01 from "@/assets/fotos/car-01.jpg";
-import car02 from "@/assets/fotos/car-02.jpg";
-import car03 from "@/assets/fotos/car-03.jpg";
-import car04 from "@/assets/fotos/car-04.jpg";
-import diptychA from "@/assets/fotos/diptych-a.jpg";
-import diptychB from "@/assets/fotos/diptych-b.jpg";
-import workBuques from "@/assets/fotos/work-buques.jpg";
-import workDecoracoes from "@/assets/fotos/work-decoracoes.jpg";
-import workDesidratados from "@/assets/fotos/work-desidratados.jpg";
-import workEternizacao from "@/assets/fotos/work-eternizacao.jpg";
-import workFloricultura from "@/assets/fotos/work-floricultura.jpg";
 import retrato from "@/assets/fotos/portrait-circle.jpg";
+import decoracaoMesaBolo from "@/assets/fotos/decoracao-mesa-bolo.jpg";
+import buqueCravosMesa from "@/assets/fotos/buque-cravos-mesa.jpg";
+import mesaOndulada from "@/assets/fotos/mesa-ondulada-arvore.jpg";
+import noiteMesasLanternas from "@/assets/fotos/noite-mesas-lanternas.jpg";
+import altarCortinasCallas from "@/assets/fotos/altar-cortinas-callas.jpg";
+import mesaDoces from "@/assets/fotos/mesa-doces-flores.jpg";
+import quadroBuqueClaro from "@/assets/fotos/quadro-buque-claro.jpg";
+import arranjoVaso from "@/assets/fotos/arranjo-desidratado-vaso.jpg";
+import quadroBuqueEscuro from "@/assets/fotos/quadro-buque-escuro.jpg";
+import arranjoMao from "@/assets/fotos/arranjo-desidratado-mao.jpg";
+import noivaVestidoAzulado from "@/assets/fotos/noiva-vestido-azulado.jpg";
+import noivaBuqueBranco from "@/assets/fotos/noiva-buque-branco.jpg";
+import noivaCostasCallas from "@/assets/fotos/noiva-costas-callas.jpg";
+import callasNoVaso from "@/assets/fotos/callas-no-vaso.jpg";
+import igrejaCorredorCallas from "@/assets/fotos/igreja-corredor-callas.jpg";
+import igrejaNoivaAltar from "@/assets/fotos/igreja-noiva-altar.jpg";
+import noivaPretoEBranco from "@/assets/fotos/noiva-preto-e-branco.jpg";
 
 /** Domínio final: defina NEXT_PUBLIC_SITE_URL no Coolify (ex.: https://seudominio.com.br). */
 export const siteUrl = normalizarUrl(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000");
@@ -51,13 +53,13 @@ export const heroFoto: Foto = {
 
 export const intro = {
   fotoPrincipal: {
-    src: workDecoracoes,
-    alt: "Mesa de casamento ao ar livre à noite, com arranjo alto de callas, taças e varais de luz.",
-    position: "50% 60%",
+    src: decoracaoMesaBolo,
+    alt: "Mesa de bolo de casamento sob lustres de palha, com parede de folhagem e arranjo grande de flores coloridas.",
+    position: "50% 55%",
   } satisfies Foto,
   fotoDetalhe: {
-    src: featured4,
-    alt: "Mesa redonda com jarra de callas brancas sobre a grama, à luz das lanternas.",
+    src: buqueCravosMesa,
+    alt: "Buquê redondo de cravos brancos sobre a mesa, com o terço da noiva ao lado.",
   } satisfies Foto,
 };
 
@@ -90,8 +92,8 @@ export const servicos: Servico[] = [
     nome: "Floricultura ao vivo",
     frase: "Mais do que flores, oferecemos amor, delicadeza e momentos especiais em cada criação.",
     texto: [
-      "A floricultura ao vivo é uma forma de reaproveitar as flores do seu próprio evento para montar buquês e entregar aos seus convidados. Assim, as flores não são jogadas fora e viram uma lembrança afetiva.",
-      "Montamos os buquês na hora do seu evento, e o seu convidado pode acompanhar de pertinho como tudo é feito.",
+      "Reaproveitamos as flores do seu próprio evento para montar mini buquês e entregar aos seus convidados na saída. Nada vai para o lixo: cada convidado leva para casa um pedacinho do seu dia, uma lembrança afetiva.",
+      "Montamos os buquês na hora, durante o evento, e o seu convidado pode acompanhar de pertinho como tudo é feito.",
     ],
     cta: "Quero na minha festa",
     mensagem: "Olá, Clarice! Quero saber sobre a floricultura ao vivo para o meu evento.",
@@ -100,7 +102,10 @@ export const servicos: Servico[] = [
     id: "buques",
     nome: "Buquês para noiva",
     frase: "Cada buquê que sai daqui carrega uma história, e o próximo pode ser o seu.",
-    texto: ["Buquês amarrados um a um, feitos para a noiva."],
+    texto: [
+      "Do buquê da noiva ao das daminhas, passando pelas lapelas do noivo e dos padrinhos: cada peça é amarrada um a um, pensada para o seu dia.",
+      "Quer um buquê para o civil e outro para o religioso? É só contar como você sonha o seu.",
+    ],
     cta: "Quero o meu buquê",
     mensagem: "Olá, Clarice! Quero saber sobre o buquê de noiva para o meu casamento.",
   },
@@ -127,24 +132,27 @@ export const servicos: Servico[] = [
   },
 ];
 
-/** Portfólio: fotos de todos os trabalhos, misturadas, sem destacar um serviço. Trocar pelas fotos que a Clarice enviar. */
+/** Portfólio: fotos de todos os trabalhos, misturadas, sem destacar um serviço. */
 export const portfolio: Foto[] = [
-  { src: featured, alt: "Mesa de bolo com parede de folhagem, arranjo grande de flores brancas, coral e amarelo e fitas laranja até o chão." },
-  { src: car02, alt: "Noiva segurando buquê de girassóis amarelos e rosas brancas." },
-  { src: workEternizacao, alt: "Buquê eternizado em quadro de vidro, em bordô, amarelo e verde, com o medalhão da marca." },
-  { src: workFloricultura, alt: "Duas floristas de avental montando buquês de callas na mesa durante o evento." },
-  { src: car03, alt: "Três arranjos de flores desidratadas vistos de cima, em tons de rosa, amarelo e pêssego." },
-  { src: workBuques, alt: "Noiva com buquê de rosas brancas ao lado do noivo, em frente a arranjos de callas." },
-  { src: diptychA, alt: "Noiva de costas segurando o buquê, com fita de cetim e pingentes de pérola." },
-  { src: workDesidratados, alt: "Arranjo de flores desidratadas em tons de laranja e creme, em vaso de cerâmica sobre bandeja dourada." },
-  { src: car01, alt: "Buquê de rosas brancas apoiado em uma cadeira branca." },
-  { src: diptychB, alt: "Quadro de vidro com buquê eternizado em tons de creme, com pérolas e o medalhão da marca." },
-  { src: car04, alt: "Mão segurando arranjo de flores desidratadas em tons de rosa e lilás, em cachepô." },
+  { src: mesaDoces, alt: "Mesa de doces e salgados sobre madeira, cercada por flores laranja, amarelas e rosa." },
+  { src: quadroBuqueClaro, alt: "Buquê eternizado em quadro com moldura de vidro, em tons de creme, com o medalhão da marca." },
+  { src: noivaCostasCallas, alt: "Noiva de costas, com véu longo, diante de uma mesa de vidro com callas brancas." },
+  { src: arranjoMao, alt: "Mão segurando arranjo de flores desidratadas em tons de laranja e azul, em cachepô." },
+  { src: igrejaCorredorCallas, alt: "Corredor de igreja com tapete branco e callas brancas nas laterais dos bancos." },
+  { src: arranjoVaso, alt: "Arranjo de flores desidratadas em tons de laranja em vaso de cerâmica, à luz do fim da tarde." },
+  { src: noivaBuqueBranco, alt: "Noiva de vestido branco segurando buquê de flores brancas." },
+  { src: quadroBuqueEscuro, alt: "Buquê eternizado em quadro branco profundo, em bordô, amarelo e verde." },
+  { src: igrejaNoivaAltar, alt: "Noiva caminhando pelo corredor da igreja, decorada com arranjos de flores brancas." },
+  { src: callasNoVaso, alt: "Callas brancas em vaso de vidro sobre a mesa." },
+  { src: noivaPretoEBranco, alt: "Noiva de véu e renda segurando o buquê, em preto e branco." },
+  { src: noivaVestidoAzulado, alt: "Noiva de vestido branco, vista de lado, segurando buquê de flores brancas." },
 ];
 
+/** Carrossel "Unindo bom gosto e afeto". */
 export const destaque: Foto[] = [
-  { src: featured2, alt: "Mesa de jantar à noite com lanternas de papel, cadeiras escuras e arranjos de flores." },
-  { src: featured3, alt: "Área externa à noite com varal de lanternas acesas sobre o espaço do evento." },
+  { src: mesaOndulada, alt: "Mesa ondulada branca cheia de arranjos de flores brancas e doces, sob uma árvore iluminada à noite.", position: "50% 55%" },
+  { src: noiteMesasLanternas, alt: "Salão ao ar livre à noite, com mesas redondas, arranjos de flores e lanternas penduradas.", position: "50% 60%" },
+  { src: altarCortinasCallas, alt: "Altar ao ar livre com cortinas claras, lustres e fileiras de callas brancas sobre a mesa do bolo.", position: "50% 55%" },
 ];
 
 /**
@@ -199,14 +207,16 @@ export const depoimentos: Depoimento[] = [
   {
     texto:
       "O meu buquê estava simplesmente impecável, exatamente como eu sonhei, mas você foi muito além: preparou também os delicados buquês das minhas daminhas, as lapelas do noivo e dos padrinhos.",
-    nome: "Noiva",
+    nome: "Vitória",
     servico: "Buquê, daminhas e lapelas",
+    quando: "agosto de 2025",
   },
   {
     texto:
       "Nosso agradecimento especial pelo buquê e pelos bottons maravilhosos do casamento! Cada detalhe foi feito com tanto carinho e ficou simplesmente perfeito.",
     nome: "Rayane",
     servico: "Buquê e bottons",
+    quando: "setembro de 2025",
   },
 ];
 

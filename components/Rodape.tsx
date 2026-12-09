@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail } from "lucide-react";
-import logo from "@/assets/fotos/logo-clara-perola.png";
+import logo from "@/assets/fotos/logo-clara-do-campo.png";
 import { contato, whats } from "@/content/site";
 import { IconeInstagram, IconeWhatsapp } from "./icones";
 
@@ -28,7 +28,7 @@ export function Rodape() {
 
         <div className="mt-16 grid gap-10 border-t border-perola/15 pt-10 md:grid-cols-12">
           <div className="md:col-span-5">
-            <Image src={logo} alt="Clara Flores do Campo — Designer floral e decoração" className="h-auto w-48 md:w-60" sizes="240px" />
+            <Image src={logo} alt="Clara Flores do Campo — Designer floral e decoração" className="h-auto w-56 md:w-72" sizes="288px" />
           </div>
           <div className="md:col-span-4">
             <h3 className="text-[0.7rem] uppercase tracking-[0.2em] text-perola/55">Contato</h3>
